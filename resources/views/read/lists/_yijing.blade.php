@@ -83,12 +83,15 @@ $rand = time();
               @foreach (['wenyan' => '文言-乾', 'wenyan_kun' => '文言-坤', 'xici1' => '系辞上', 'xici2' => '系辞下', 'shuogua' => '说卦', 'xugua' => '序卦', 'zagua' => '杂卦'] as $code => $name)
               <td style="text-align:center;padding-left:3px;padding-right:1px;padding-bottom:3px; padding-top:5px;">
                 <span style="margin: 0px;font-size:@if ($mobileClass) 9pt @else 14pt @endif;">
-                  <a href="/show-yizhuan-{{$code}}">
-                    {{$name}}传
-                  </a>
+                  <a href="/show-yizhuan-{{$code}}">{{$name}}</a>
                 </span>
               </td>
               @endforeach
+              <td style="text-align:center;padding-left:3px;padding-right:1px;padding-bottom:3px; padding-top:5px;">
+                <span style="margin: 0px;font-size:@if ($mobileClass) 9pt @else 14pt @endif;">
+                  <a href="/yijing-serial">易象</a>
+                </span>
+              </td>
             </tbody>
           </table>
         </div>
